@@ -1,8 +1,8 @@
 ---
 type: index
-title: "Chase Chappell — Shorts Catalog (269)"
+title: "Chase Chappell — Shorts Catalog (270)"
 created: 2026-08-20
-updated: 2026-11-27
+updated: 2026-12-02
 tags:
   - marketing
   - ecommerce
@@ -16,12 +16,13 @@ related:
 
 # Chase Chappell — Shorts Catalog
 
-**269 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-11-27). Click **Watch** to open the actual clip.
+**270 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-02). Click **Watch** to open the actual clip.
 
 Brand stories / theses: [[Brand atlas]]. Long-form: [[Source index]].
 
 | Date | Title | Views | Watch |
 |---|---|---:|---|
+| 2026-12-02 | I turned this 1 product photo into 3 ads to test on meta using Higgsfield 😱 | 534 | [KFy6BJNrvK8](https://youtu.be/KFy6BJNrvK8) |
 | 2026-11-27 | How to Scale Meta Ads with a $1M/Month Budget 🤑 | 1,273 | [_LZ0YrvWBh4](https://youtu.be/_LZ0YrvWBh4) |
 | 2026-11-25 | These brands put on a 10/10 pop-up marketing masterclass at F1 Las Vegas 🏎️ | 513 | [RvQ1-liEIjk](https://youtu.be/RvQ1-liEIjk) |
 | 2026-11-24 | Meta’s NEW Algorithm is Here 😱 | 236 | [PAABgqEP0Ks](https://youtu.be/PAABgqEP0Ks) |

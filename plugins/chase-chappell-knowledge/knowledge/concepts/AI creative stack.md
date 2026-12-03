@@ -1,7 +1,7 @@
 ---
 title: AI creative stack
 source: "Chase Chappell YouTube"
-verified: 2026-11-18
+verified: 2026-12-02
 drift-risk: high
 related:
   - "[[33 percent rule]]"
@@ -23,6 +23,8 @@ Chain: Claude + Shopify connector (site) → brand kit (Higgsfield / Nano Banana
 **Meta Ads MCP analysis (Nov 2026):** move beyond Ads Manager's default columns. Give Claude AOV, COGS, shipping and target margin to derive break-even economics; group performance by hook, angle, funnel stage and format; compare 3/7/14/30-day windows to estimate creative win rate, winner spend concentration and fatigue; then surface wasted spend and production gaps. Treat the resulting recommendation as analysis for operator review, not permission to auto-publish. [Watch](https://youtu.be/AKvev3zRH_E)
 
 **AI variation guardrail (Nov 2026):** multiply proven assets rather than replacing the creative system. Begin with real product photography, top-performing ads and converting UGC; vary backgrounds, product scenes, hooks, scripts, captions and edits; keep the actual product, real creators and brand identity fixed. Launch the variants into Meta testing and let performance decide the next production round. Chase claims a **10×** content-production goal and suggests **20** scene/background variants; these are directional claims, not audited benchmarks. H&M's claimed model twins and L’Oréal's claimed internal content platform are examples, not proof of lift. [Watch](https://youtu.be/bWSwf_WRp3Q)
+
+**AI as pre-production research (Dec 2026):** before paying for a full product shoot, turn one real product photo into deliberately different motion concepts and test the product angles on Meta. Chase's three directions are: a slow camera push with moving light, a tight close-up of the differentiating detail, and the product in the moment a customer would reach for it. Use the test to decide what deserves more production—not as a substitute for production itself. [Watch](https://youtu.be/KFy6BJNrvK8)
 
 Creative-to-spend ratio: July Happy Dad claimed +10% new ads / +131% spend → ROAS died.
 
