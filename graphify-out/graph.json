@@ -692,6 +692,16 @@
       "id": "note_chase_chappell_andromeda_2_0",
       "community": 0,
       "norm_label": "chase chappell - andromeda 2.0"
+    },
+    {
+      "label": "Chase Chappell - Inside Neurogum",
+      "file_type": "document",
+      "source_file": "sources/Chase Chappell - Inside Neurogum.md",
+      "source_location": null,
+      "_origin": "extracted",
+      "id": "note_chase_chappell_inside_neurogum",
+      "community": 1,
+      "norm_label": "chase chappell - inside neurogum"
     }
   ],
   "links": [
@@ -3895,6 +3905,72 @@
       "_origin": "extracted",
       "source": "note_chase_chappell_andromeda_2_0",
       "target": "note_source_index"
+    },
+    {
+      "relation": "wikilink",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "brands/Brand atlas.md",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "extracted",
+      "source": "note_brand_atlas",
+      "target": "note_chase_chappell_inside_neurogum"
+    },
+    {
+      "relation": "wikilink",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "concepts/TikTok Shop army.md",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "extracted",
+      "source": "note_brand_atlas",
+      "target": "note_tiktok_shop_army"
+    },
+    {
+      "relation": "wikilink",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "sources/Chase Chappell - Inside Neurogum.md",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "extracted",
+      "source": "note_chase_chappell_inside_neurogum",
+      "target": "note_five_levels_of_brands"
+    },
+    {
+      "relation": "wikilink",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "sources/Chase Chappell - Inside Neurogum.md",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "extracted",
+      "source": "note_chase_chappell_inside_neurogum",
+      "target": "note_playbook"
+    },
+    {
+      "relation": "wikilink",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "sources/Source index.md",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "extracted",
+      "source": "note_chase_chappell_inside_neurogum",
+      "target": "note_source_index"
+    },
+    {
+      "relation": "wikilink",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "sources/Chase Chappell - Inside Neurogum.md",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "extracted",
+      "source": "note_chase_chappell_inside_neurogum",
+      "target": "note_tiktok_shop_army"
     }
   ]
 }

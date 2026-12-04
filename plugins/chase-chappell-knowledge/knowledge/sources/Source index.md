@@ -1,15 +1,16 @@
 ---
 title: Source index
 source: "Chase Chappell YouTube"
-verified: 2026-11-22
+verified: 2026-12-04
 ---
 
 # Source index
 
-43 long-form cards. Click **Watch**. Doctrine lives in `../concepts/`.
+44 long-form cards. Click **Watch**. Doctrine lives in `../concepts/`.
 
 | Date | Note | Watch | Thesis |
 |---|---|---|---|
+| 2026-12-03 | [[Chase Chappell - Inside Neurogum]] | [X8j0glgmhgc](https://www.youtube.com/watch?v=X8j0glgmhgc) | Win a niche community, use earned media to broaden demand, learn in ecommerce, then reduce purchase friction with retail and build credibility through partnerships. |
 | 2026-11-21 | [[Chase Chappell - Andromeda 2.0]] | [pz2OpRD6X8c](https://www.youtube.com/watch?v=pz2OpRD6X8c) | Shift from format diversity alone to motivation diversity; separate creative delivery from performance, then scale proven ads and retest under-delivered concepts. |
 | 2026-11-13 | [[Chase Chappell - Rise of Bloom Nutrition]] | [yv4VVX49gTA](https://youtu.be/yv4VVX49gTA) | Exchange each locally successful asset for the next distribution unlock: audience, broader positioning, public marketplace proof, retail and beverage infrastructure. |
 | 2026-11-06 | [[Chase Chappell - Rise of Touchland]] | [WJlRsWyv5cs](https://youtu.be/WJlRsWyv5cs) | Premiumize a commodity through observed pain, gifting and collectibility; let premium retail and a creator army compound awareness with availability. |

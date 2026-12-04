@@ -1,13 +1,13 @@
 {
   "brands/Brand atlas.md": {
-    "mtime": 1794963685.7818065,
-    "ast_hash": "7fd8f06af7df83b69a67dabc4e110a0f",
-    "semantic_hash": "7fd8f06af7df83b69a67dabc4e110a0f"
+    "mtime": 1796346169.4122896,
+    "ast_hash": "5459810a8891f8590329c28d3e7775a1",
+    "semantic_hash": "5459810a8891f8590329c28d3e7775a1"
   },
   "brands/Shorts catalog.md": {
-    "mtime": 1795050060.4246926,
-    "ast_hash": "47b25e15f7462c9ee303df1cdd00ce67",
-    "semantic_hash": "47b25e15f7462c9ee303df1cdd00ce67"
+    "mtime": 1796346169.4011922,
+    "ast_hash": "82e63ff6d801b129b893074c639b6091",
+    "semantic_hash": "82e63ff6d801b129b893074c639b6091"
   },
   "concepts/33 percent rule.md": {
     "mtime": 1795050060.5350506,
@@ -20,9 +20,9 @@
     "semantic_hash": "93fcb12b05f763aff022dc71f25fddc0"
   },
   "concepts/AI creative stack.md": {
-    "mtime": 1794963685.8984168,
-    "ast_hash": "865a4734601a17f030857305b8451d4f",
-    "semantic_hash": "865a4734601a17f030857305b8451d4f"
+    "mtime": 1796259707.5346549,
+    "ast_hash": "d248848c2ac1371fa3756e724e8142fe",
+    "semantic_hash": "d248848c2ac1371fa3756e724e8142fe"
   },
   "concepts/Andromeda stack.md": {
     "mtime": 1795309333.2969854,
@@ -100,9 +100,9 @@
     "semantic_hash": "f89805dd1f4412e4aa6b18cf5bfe185c"
   },
   "concepts/TikTok Shop army.md": {
-    "mtime": 1794618128.9920926,
-    "ast_hash": "a92a813cd9c2a9213cfe80f515b62f68",
-    "semantic_hash": "a92a813cd9c2a9213cfe80f515b62f68"
+    "mtime": 1796346169.3619356,
+    "ast_hash": "812481f809e2f0d42c3f5023dbbdc977",
+    "semantic_hash": "812481f809e2f0d42c3f5023dbbdc977"
   },
   "concepts/Villain marketing.md": {
     "mtime": 1787241054.7637289,
@@ -274,6 +274,11 @@
     "ast_hash": "12076def8dabbcbc943bb55db5e03735",
     "semantic_hash": "12076def8dabbcbc943bb55db5e03735"
   },
+  "sources/Chase Chappell - Inside Neurogum.md": {
+    "mtime": 1796346168.9551957,
+    "ast_hash": "f7c86dee255bf41c195fd709dee6a290",
+    "semantic_hash": "f7c86dee255bf41c195fd709dee6a290"
+  },
   "sources/Chase Chappell - Meta Ad Creatives That Stop The Scroll.md": {
     "mtime": 1787239363.4549162,
     "ast_hash": "832be40fc3954e671b57dc59ad5675f8",
@@ -340,8 +345,8 @@
     "semantic_hash": "f6f8296dfab62772e42fe764da632a1f"
   },
   "sources/Source index.md": {
-    "mtime": 1795309333.174012,
-    "ast_hash": "10c3b4e030360a18bdbce49bcec8520a",
-    "semantic_hash": "10c3b4e030360a18bdbce49bcec8520a"
+    "mtime": 1796346168.9747064,
+    "ast_hash": "2a5248dac2a3a680d0128921bb8f7f4c",
+    "semantic_hash": "2a5248dac2a3a680d0128921bb8f7f4c"
   }
 }
