@@ -1,8 +1,8 @@
 ---
 type: index
-title: "Chase Chappell — Shorts Catalog (271)"
+title: "Chase Chappell — Shorts Catalog (272)"
 created: 2026-08-20
-updated: 2026-12-04
+updated: 2026-12-05
 tags:
   - marketing
   - ecommerce
@@ -16,12 +16,13 @@ related:
 
 # Chase Chappell — Shorts Catalog
 
-**271 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-03). Click **Watch** to open the actual clip.
+**272 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-04). Click **Watch** to open the actual clip.
 
 Brand stories / theses: [[Brand atlas]]. Long-form: [[Source index]].
 
 | Date | Title | Views | Watch |
 |---|---|---:|---|
+| 2026-12-04 | How A Shark Tank Reject Built a $100M Brand 🤯 Be sure to watch the Neuro Gum behind-the-scenes HQ | 324 | [7Un7ZQLL4iE](https://www.youtube.com/watch?v=7Un7ZQLL4iE) |
 | 2026-12-03 | NeuroGum’s $100M Brand Strategy 😱 | 508 | [Hyvue8QAKZo](https://www.youtube.com/watch?v=Hyvue8QAKZo) |
 | 2026-12-02 | I turned this 1 product photo into 3 ads to test on meta using Higgsfield 😱 | 534 | [KFy6BJNrvK8](https://youtu.be/KFy6BJNrvK8) |
 | 2026-11-27 | How to Scale Meta Ads with a $1M/Month Budget 🤑 | 1,273 | [_LZ0YrvWBh4](https://youtu.be/_LZ0YrvWBh4) |

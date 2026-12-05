@@ -1,7 +1,7 @@
 ---
 title: Brand atlas
 source: "Chase Chappell YouTube Shorts"
-verified: 2026-12-04
+verified: 2026-12-05
 drift-risk: medium
 source_url: "https://www.youtube.com/@ChaseChappell/shorts"
 ---
@@ -63,7 +63,7 @@ Shorts = brand-story machine. Three levers repeat: (1) unique Meta ad volume, (2
 | **Gatorade** | No economics stated | Turn sampling into participation with reaction-speed challenges and leaderboards, making attendees customers, creators and distribution channels; all outcomes are Chase's claimed strategic interpretation | [RvQ1-liEIjk](https://youtu.be/RvQ1-liEIjk) |
 | **Hello Kitty × F1 Academy** | No economics stated | Use exclusive merchandise, a custom race car and photo moments to attach the brand to existing race attention and generate reusable attendee content; mechanism claimed by Chase | [RvQ1-liEIjk](https://youtu.be/RvQ1-liEIjk) |
 | **Wella** | No economics stated | A beauty pit stop combined hairstyling, free products and content creation so an event activation could produce assets and awareness beyond its three-day run; mechanism claimed by Chase | [RvQ1-liEIjk](https://youtu.be/RvQ1-liEIjk) |
-| **NeuroGum (Neuro)** | Chase claims $100M+ annual revenue in the long-form; the Short claims $80M+ in TikTok Shop sales (period unspecified) and 540+ active Facebook ads | Train Shop affiliates with winning scripts and reusable podcast, press and Shark Tank clips; bring winning creator content into Meta ads. [[Chase Chappell - Inside Neurogum]] traces the earlier path from a niche community to earned media, ecommerce and retail | [Short](https://www.youtube.com/watch?v=Hyvue8QAKZo) · [Long-form](https://www.youtube.com/watch?v=X8j0glgmhgc) |
+| **NeuroGum (Neuro)** | Chase's claimed figures: $100M+ annual revenue (long-form); $80M+ in TikTok Shop sales (period unspecified); 540+ active Facebook ads; over 1,000 shoppable videos per day at one point (duration unspecified) | Use a private TikTok Shop creator community to train affiliates and share winning hooks and reusable podcast, press and Shark Tank clips; move top-performing creator videos into Meta ads. [[Chase Chappell - Inside Neurogum]] traces the earlier path from a niche community to earned media, ecommerce and retail | [Shop sales Short](https://www.youtube.com/watch?v=Hyvue8QAKZo) · [Creator volume Short](https://www.youtube.com/watch?v=7Un7ZQLL4iE) · [Long-form](https://www.youtube.com/watch?v=X8j0glgmhgc) |
 
 **TTS specialists (claimed):** Medicube $331M · The Ordinary $37M (47K aff / 87K videos) · Comfrt $75M (4 videos/creator) · Bali Body 100K invites.
 
