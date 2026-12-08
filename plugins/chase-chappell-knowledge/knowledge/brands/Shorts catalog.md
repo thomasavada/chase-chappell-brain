@@ -1,8 +1,8 @@
 ---
 type: index
-title: "Chase Chappell — Shorts Catalog (272)"
+title: "Chase Chappell — Shorts Catalog (273)"
 created: 2026-08-20
-updated: 2026-12-05
+updated: 2026-12-08
 tags:
   - marketing
   - ecommerce
@@ -16,12 +16,13 @@ related:
 
 # Chase Chappell — Shorts Catalog
 
-**272 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-04). Click **Watch** to open the actual clip.
+**273 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-07). Click **Watch** to open the actual clip.
 
 Brand stories / theses: [[Brand atlas]]. Long-form: [[Source index]].
 
 | Date | Title | Views | Watch |
 |---|---|---:|---|
+| 2026-12-07 | 2 of my companies, Ads Mastery and DOE Media, just made the Inc — Chase claimed both made the 2026 Inc. 5000. He recommends vetting growth partners on what they’ve built themselves, not just on client results: staffing, fulfillment, cash flow, and sales operations must keep pace with marketing. | 136 | [G9iSLGsempY](https://www.youtube.com/watch?v=G9iSLGsempY) |
 | 2026-12-04 | How A Shark Tank Reject Built a $100M Brand 🤯 Be sure to watch the Neuro Gum behind-the-scenes HQ | 324 | [7Un7ZQLL4iE](https://www.youtube.com/watch?v=7Un7ZQLL4iE) |
 | 2026-12-03 | NeuroGum’s $100M Brand Strategy 😱 | 508 | [Hyvue8QAKZo](https://www.youtube.com/watch?v=Hyvue8QAKZo) |
 | 2026-12-02 | I turned this 1 product photo into 3 ads to test on meta using Higgsfield 😱 | 534 | [KFy6BJNrvK8](https://youtu.be/KFy6BJNrvK8) |
