@@ -1,8 +1,8 @@
 ---
 type: index
-title: "Chase Chappell — Shorts Catalog (273)"
+title: "Chase Chappell — Shorts Catalog (274)"
 created: 2026-08-20
-updated: 2026-12-08
+updated: 2026-12-09
 tags:
   - marketing
   - ecommerce
@@ -16,12 +16,13 @@ related:
 
 # Chase Chappell — Shorts Catalog
 
-**273 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-07). Click **Watch** to open the actual clip.
+**274 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-08). Click **Watch** to open the actual clip.
 
 Brand stories / theses: [[Brand atlas]]. Long-form: [[Source index]].
 
 | Date | Title | Views | Watch |
 |---|---|---:|---|
+| 2026-12-08 | Higgsfield AI’s newest update, Happy Wan, is absolutely insane 😱 — Chase turns a use occasion from Shopify reviews into a Meta ad storyboard: dry shampoo between the gym and dinner, shown as a mirror check, quick touch-up, and product reveal. He claimed Happy Wan can generate up to 45 seconds of footage from a product photo and shot prompts. | 241 | [9vEBrRDPA6Y](https://www.youtube.com/watch?v=9vEBrRDPA6Y) |
 | 2026-12-07 | 2 of my companies, Ads Mastery and DOE Media, just made the Inc — Chase claimed both made the 2026 Inc. 5000. He recommends vetting growth partners on what they’ve built themselves, not just on client results: staffing, fulfillment, cash flow, and sales operations must keep pace with marketing. | 136 | [G9iSLGsempY](https://www.youtube.com/watch?v=G9iSLGsempY) |
 | 2026-12-04 | How A Shark Tank Reject Built a $100M Brand 🤯 Be sure to watch the Neuro Gum behind-the-scenes HQ | 324 | [7Un7ZQLL4iE](https://www.youtube.com/watch?v=7Un7ZQLL4iE) |
 | 2026-12-03 | NeuroGum’s $100M Brand Strategy 😱 | 508 | [Hyvue8QAKZo](https://www.youtube.com/watch?v=Hyvue8QAKZo) |
