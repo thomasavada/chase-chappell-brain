@@ -1,7 +1,7 @@
 ---
 title: AI creative stack
 source: "Chase Chappell YouTube"
-verified: 2026-12-09
+verified: 2026-12-12
 drift-risk: high
 related:
   - "[[33 percent rule]]"
@@ -27,6 +27,8 @@ Chain: Claude + Shopify connector (site) → brand kit (Higgsfield / Nano Banana
 **AI as pre-production research (Dec 2026):** before paying for a full product shoot, turn one real product photo into deliberately different motion concepts and test the product angles on Meta. Chase's three directions are: a slow camera push with moving light, a tight close-up of the differentiating detail, and the product in the moment a customer would reach for it. Use the test to decide what deserves more production—not as a substitute for production itself. [Watch](https://youtu.be/KFy6BJNrvK8)
 
 **Find the opening scene in reviews (Dec 2026):** search Shopify reviews of the best seller for phrases like “I use this when” to find the moment a customer reaches for the product. Turn that occasion into the opening shot before generating footage from a real product photo. Chase's dry-shampoo example starts with a gym mirror check before dinner, then shows a quick touch-up and the bottle. [Watch](https://www.youtube.com/watch?v=9vEBrRDPA6Y)
+
+**Creatify Max (Dec 2026):** Chase claims the tool can identify top-performing UGC in the ad account and generate variants with AI creators. Use real-creator ads to establish what sells first. In his example, keep the product demo that drove sales and test a different creator, opening line, or product angle. The Short offers no measured lift. [Watch](https://www.youtube.com/watch?v=72YFANKnIDg)
 
 Creative-to-spend ratio: July Happy Dad claimed +10% new ads / +131% spend → ROAS died.
 

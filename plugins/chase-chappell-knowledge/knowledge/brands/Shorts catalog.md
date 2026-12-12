@@ -1,8 +1,8 @@
 ---
 type: index
-title: "Chase Chappell — Shorts Catalog (274)"
+title: "Chase Chappell — Shorts Catalog (276)"
 created: 2026-08-20
-updated: 2026-12-09
+updated: 2026-12-12
 tags:
   - marketing
   - ecommerce
@@ -16,12 +16,14 @@ related:
 
 # Chase Chappell — Shorts Catalog
 
-**274 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-08). Click **Watch** to open the actual clip.
+**276 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-11). Click **Watch** to open the actual clip.
 
 Brand stories / theses: [[Brand atlas]]. Long-form: [[Source index]].
 
 | Date | Title | Views | Watch |
 |---|---|---:|---|
+| 2026-12-11 | How $100M Brands Iterate on Winning Meta Ads 😱 (1:38) — Chase recommends using long-running competitor statics as references, then testing distinct video formats for purchases before making 10–20 variants of a winner. Share top-converting examples with affiliates weekly, get usage rights before running creator content on Meta, and use AI to extend proven formats. The title’s $100M framing is Chase’s claim, not an audited benchmark. | 429 | [_fAvVCCyOjQ](https://www.youtube.com/watch?v=_fAvVCCyOjQ) |
+| 2026-12-11 | Creatify’s NEW Update to Multiply Your Best UGC ‼️ (0:43) — Chase claims Creatify Max can find top-performing UGC in an ad account and generate variants with AI creators. Start with real creator ads and use sales to select the format; keep the winning demo and test a different creator, opening line, or product angle. | 278 | [72YFANKnIDg](https://www.youtube.com/watch?v=72YFANKnIDg) |
 | 2026-12-08 | Higgsfield AI’s newest update, Happy Wan, is absolutely insane 😱 — Chase turns a use occasion from Shopify reviews into a Meta ad storyboard: dry shampoo between the gym and dinner, shown as a mirror check, quick touch-up, and product reveal. He claimed Happy Wan can generate up to 45 seconds of footage from a product photo and shot prompts. | 241 | [9vEBrRDPA6Y](https://www.youtube.com/watch?v=9vEBrRDPA6Y) |
 | 2026-12-07 | 2 of my companies, Ads Mastery and DOE Media, just made the Inc — Chase claimed both made the 2026 Inc. 5000. He recommends vetting growth partners on what they’ve built themselves, not just on client results: staffing, fulfillment, cash flow, and sales operations must keep pace with marketing. | 136 | [G9iSLGsempY](https://www.youtube.com/watch?v=G9iSLGsempY) |
 | 2026-12-04 | How A Shark Tank Reject Built a $100M Brand 🤯 Be sure to watch the Neuro Gum behind-the-scenes HQ | 324 | [7Un7ZQLL4iE](https://www.youtube.com/watch?v=7Un7ZQLL4iE) |
