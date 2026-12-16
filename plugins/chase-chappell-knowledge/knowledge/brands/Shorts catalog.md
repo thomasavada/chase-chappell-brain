@@ -1,8 +1,8 @@
 ---
 type: index
-title: "Chase Chappell — Shorts Catalog (277)"
+title: "Chase Chappell — Shorts Catalog (278)"
 created: 2026-08-20
-updated: 2026-12-15
+updated: 2026-12-16
 tags:
   - marketing
   - ecommerce
@@ -16,12 +16,13 @@ related:
 
 # Chase Chappell — Shorts Catalog
 
-**277 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-14). Click **Watch** to open the actual clip.
+**278 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-15). Click **Watch** to open the actual clip.
 
 Brand stories / theses: [[Brand atlas]]. Long-form: [[Source index]].
 
 | Date | Title | Views | Watch |
 |---|---|---:|---|
+| 2026-12-15 | Touchland’s $880M Exit Strategy 👋🏼 (0:57) — Chase says redesigned packaging and fragrances made sanitizer a beauty accessory; creators placed it alongside prestige makeup and skincare, a positioning he credits with helping Touchland reach Sephora and Ulta. The $10 selling price and $880M exit headline are claimed. | 979 | [m5Gj0ow-goY](https://www.youtube.com/watch?v=m5Gj0ow-goY) |
 | 2026-12-14 | 2027 Marketing Predictions: Small Teams Scale the Fastest 🔥 (1:40) — Chase predicts brands will trade multiple agencies for four in-house roles (paid acquisition across Meta, Google, and TikTok Shop; site conversion and retention; creator and affiliate management; ad creative) plus a fractional CMO. He expects AI-assisted reporting and ad variations to help those teams test and act faster, not that higher spend will decide who scales fastest. | 191 | [pPHB79VUqVE](https://www.youtube.com/watch?v=pPHB79VUqVE) |
 | 2026-12-11 | How $100M Brands Iterate on Winning Meta Ads 😱 (1:38) — Chase recommends using long-running competitor statics as references, then testing distinct video formats for purchases before making 10–20 variants of a winner. Share top-converting examples with affiliates weekly, get usage rights before running creator content on Meta, and use AI to extend proven formats. The title’s $100M framing is Chase’s claim, not an audited benchmark. | 429 | [_fAvVCCyOjQ](https://www.youtube.com/watch?v=_fAvVCCyOjQ) |
 | 2026-12-11 | Creatify’s NEW Update to Multiply Your Best UGC ‼️ (0:43) — Chase claims Creatify Max can find top-performing UGC in an ad account and generate variants with AI creators. Start with real creator ads and use sales to select the format; keep the winning demo and test a different creator, opening line, or product angle. | 278 | [72YFANKnIDg](https://www.youtube.com/watch?v=72YFANKnIDg) |
