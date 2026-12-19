@@ -1,15 +1,16 @@
 ---
 title: Source index
 source: "Chase Chappell YouTube"
-verified: 2026-12-04
+verified: 2026-12-19
 ---
 
 # Source index
 
-44 long-form cards. Click **Watch**. Doctrine lives in `../concepts/`.
+45 long-form cards. Click **Watch**. Doctrine lives in `../concepts/`.
 
 | Date | Note | Watch | Thesis |
 |---|---|---|---|
+| 2026-12-18 | [[Chase Chappell - Inside Ryse]] | [VXOIzNRtoUo](https://www.youtube.com/watch?v=VXOIzNRtoUo) | Use creator sales proof and familiar licensed flavors to earn trial; account for fulfillment, retail price conflict and margin before treating TikTok Shop reach as a retail halo. |
 | 2026-12-03 | [[Chase Chappell - Inside Neurogum]] | [X8j0glgmhgc](https://www.youtube.com/watch?v=X8j0glgmhgc) | Win a niche community, use earned media to broaden demand, learn in ecommerce, then reduce purchase friction with retail and build credibility through partnerships. |
 | 2026-11-21 | [[Chase Chappell - Andromeda 2.0]] | [pz2OpRD6X8c](https://www.youtube.com/watch?v=pz2OpRD6X8c) | Shift from format diversity alone to motivation diversity; separate creative delivery from performance, then scale proven ads and retest under-delivered concepts. |
 | 2026-11-13 | [[Chase Chappell - Rise of Bloom Nutrition]] | [yv4VVX49gTA](https://youtu.be/yv4VVX49gTA) | Exchange each locally successful asset for the next distribution unlock: audience, broader positioning, public marketplace proof, retail and beverage infrastructure. |

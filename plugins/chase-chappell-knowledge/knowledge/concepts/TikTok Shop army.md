@@ -1,7 +1,7 @@
 ---
 title: TikTok Shop army
 source: "Chase Chappell YouTube"
-verified: 2026-12-04
+verified: 2026-12-19
 drift-risk: medium
 related:
   - "[[Partnership Hub and Euka]]"
@@ -29,6 +29,8 @@ Samples without training create volume, not winners. Attach an already-winning v
 Bloom is the retention version of the same loop: Discord + brief + winner library + weekly coaching; commission creates posts, winners become new examples, then paid Shop Ads/GMV Max distributes them. Chase claims **70K+ affiliates, 185K+ shoppable videos, nearly 40K shoppable Lives, and ~$500M/year**. [Watch](https://youtu.be/WYzHJbBLQ-c)
 
 A later Bloom case study gives a different, unreconciled snapshot: **56K+ creators and 230K+ shoppable videos**, or roughly four videos per creator. It adds the channel-economics point: Bloom kept using Shop near break-even because creator demand also moved retail and Amazon, so channel-level ROAS understated the system's role. Both snapshots and the spillover range are **claimed**. [Watch](https://youtu.be/yv4VVX49gTA)
+
+**A retail halo is not automatic.** In [[Chase Chappell - Inside Ryse]], the founder says subsidized Shop prices initially upset retail partners without producing a halo. He later describes customers buying at GNC and Amazon after Shop sellouts, but says RYSE still cut back because Shop itself wasn't profitable. The reported spillover is a claim, not measured incrementality. Evaluate Shop margin, retail price conflict and downstream sales separately rather than taking Shop views as proof of retail lift. [Watch](https://www.youtube.com/watch?v=VXOIzNRtoUo&t=1004s)
 
 **Give creators proof assets as well as winning scripts.** Chase says NeuroGum gave affiliates a library of podcast, press and Shark Tank clips they could reuse as third-party validation. The library turns a one-off media appearance into material for multiple creator videos; winning creator content can then feed Meta ads. [Watch](https://www.youtube.com/watch?v=Hyvue8QAKZo&t=24s) · [[Brand atlas]]
 

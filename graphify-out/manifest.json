@@ -1,13 +1,13 @@
 {
   "brands/Brand atlas.md": {
-    "mtime": 1796346169.4122896,
-    "ast_hash": "5459810a8891f8590329c28d3e7775a1",
-    "semantic_hash": "5459810a8891f8590329c28d3e7775a1"
+    "mtime": 1797555638.416183,
+    "ast_hash": "267a4acbb946f0d401b77d687205c86f",
+    "semantic_hash": "267a4acbb946f0d401b77d687205c86f"
   },
   "brands/Shorts catalog.md": {
-    "mtime": 1796346169.4011922,
-    "ast_hash": "82e63ff6d801b129b893074c639b6091",
-    "semantic_hash": "82e63ff6d801b129b893074c639b6091"
+    "mtime": 1797555638.6889453,
+    "ast_hash": "ad22b1f56e156b51736cb89fca01e467",
+    "semantic_hash": "ad22b1f56e156b51736cb89fca01e467"
   },
   "concepts/33 percent rule.md": {
     "mtime": 1795050060.5350506,
@@ -20,9 +20,9 @@
     "semantic_hash": "93fcb12b05f763aff022dc71f25fddc0"
   },
   "concepts/AI creative stack.md": {
-    "mtime": 1796259707.5346549,
-    "ast_hash": "d248848c2ac1371fa3756e724e8142fe",
-    "semantic_hash": "d248848c2ac1371fa3756e724e8142fe"
+    "mtime": 1797037324.7561786,
+    "ast_hash": "2022333cf30bc27acaf681acd36f97b7",
+    "semantic_hash": "2022333cf30bc27acaf681acd36f97b7"
   },
   "concepts/Andromeda stack.md": {
     "mtime": 1795309333.2969854,
@@ -85,9 +85,9 @@
     "semantic_hash": "f35c17d54ddc80977eb9682a2b91e0fd"
   },
   "concepts/Partnership Hub and Euka.md": {
-    "mtime": 1793235830.2484438,
-    "ast_hash": "ccc827f4b8008a30372a6bb33ab3ed00",
-    "semantic_hash": "ccc827f4b8008a30372a6bb33ab3ed00"
+    "mtime": 1797037324.7673383,
+    "ast_hash": "c4d92faaec0c812987037c3782cdd036",
+    "semantic_hash": "c4d92faaec0c812987037c3782cdd036"
   },
   "concepts/Shopify CRO.md": {
     "mtime": 1793408521.9386206,
@@ -100,9 +100,9 @@
     "semantic_hash": "f89805dd1f4412e4aa6b18cf5bfe185c"
   },
   "concepts/TikTok Shop army.md": {
-    "mtime": 1796346169.3619356,
-    "ast_hash": "812481f809e2f0d42c3f5023dbbdc977",
-    "semantic_hash": "812481f809e2f0d42c3f5023dbbdc977"
+    "mtime": 1797642092.0267549,
+    "ast_hash": "40636f6ae08f0969d70aae32a72d84d6",
+    "semantic_hash": "40636f6ae08f0969d70aae32a72d84d6"
   },
   "concepts/Villain marketing.md": {
     "mtime": 1787241054.7637289,
@@ -279,6 +279,11 @@
     "ast_hash": "f7c86dee255bf41c195fd709dee6a290",
     "semantic_hash": "f7c86dee255bf41c195fd709dee6a290"
   },
+  "sources/Chase Chappell - Inside Ryse.md": {
+    "mtime": 1797642104.7700677,
+    "ast_hash": "684e57a1975d78c61569df8b9e3f249b",
+    "semantic_hash": "684e57a1975d78c61569df8b9e3f249b"
+  },
   "sources/Chase Chappell - Meta Ad Creatives That Stop The Scroll.md": {
     "mtime": 1787239363.4549162,
     "ast_hash": "832be40fc3954e671b57dc59ad5675f8",
@@ -345,8 +350,8 @@
     "semantic_hash": "f6f8296dfab62772e42fe764da632a1f"
   },
   "sources/Source index.md": {
-    "mtime": 1796346168.9747064,
-    "ast_hash": "2a5248dac2a3a680d0128921bb8f7f4c",
-    "semantic_hash": "2a5248dac2a3a680d0128921bb8f7f4c"
+    "mtime": 1797642091.919037,
+    "ast_hash": "f43035b3bac4e5c1f164c9be7ba885bb",
+    "semantic_hash": "f43035b3bac4e5c1f164c9be7ba885bb"
   }
 }

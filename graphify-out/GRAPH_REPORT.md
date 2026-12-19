@@ -1,22 +1,22 @@
-# Graph Report - /Users/thomas/Projects/chase-chappell-brain/plugins/chase-chappell-knowledge/knowledge  (2026-12-04)
+# Graph Report - /Users/thomas/Projects/chase-chappell-brain/plugins/chase-chappell-knowledge/knowledge  (2026-12-19)
 
 ## Corpus Check
-- 70 files · ~20,645 words
+- 71 files · ~22,019 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 70 nodes · 297 edges · 7 communities
+- 71 nodes · 302 edges · 7 communities
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## God Nodes (most connected - your core abstractions)
-1. `playbook` - 63 edges
-2. `Source index` - 49 edges
+1. `playbook` - 64 edges
+2. `Source index` - 50 edges
 3. `33 percent rule` - 26 edges
 4. `index` - 24 edges
 5. `Metric diagnosis tree` - 18 edges
-6. `4-campaign method` - 17 edges
-7. `TikTok Shop army` - 17 edges
+6. `TikTok Shop army` - 18 edges
+7. `4-campaign method` - 17 edges
 8. `Email and SMS` - 16 edges
 9. `Three levels of purchase` - 16 edges
 10. `glossary` - 14 edges
@@ -39,7 +39,7 @@ Nodes (10): AI creative stack, Chase Chappell - 10X Ecommerce UGC Creator Army, 
 Nodes (5): Chase Chappell - Copy This Facebook Ad Strategy, Chase Chappell - Ecommerce Funnel They Beg to Buy, Chase Chappell - Scale Facebook Ads 2026, Chase Chappell - Sell For 8X More, Source index
 
 ### Community 5 - "TikTok Shop army"
-Nodes (4): Chase Chappell - 0 to 315K TikTok Shop in 30 Days, Chase Chappell - 13 Hour Marketing Course, Chase Chappell - Bloom 17M TikTok Shop Strategy, TikTok Shop army
+Nodes (5): Chase Chappell - 0 to 315K TikTok Shop in 30 Days, Chase Chappell - 13 Hour Marketing Course, Chase Chappell - Bloom 17M TikTok Shop Strategy, Chase Chappell - Inside Ryse, TikTok Shop army
 
 ### Community 6 - "Hub + Euka army"
 Nodes (6): Chase Chappell - 10X Meta Ad Account, Chase Chappell - AI Agent Automates UGC Creators, Chase Chappell - Meta UGC Partnership Ads Hub, Chase Chappell - UGC Creator Army Full Guide, Chase Chappell - UGC Video Tier List, Partnership Hub and Euka

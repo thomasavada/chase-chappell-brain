@@ -702,6 +702,16 @@
       "id": "note_chase_chappell_inside_neurogum",
       "community": 1,
       "norm_label": "chase chappell - inside neurogum"
+    },
+    {
+      "label": "Chase Chappell - Inside Ryse",
+      "file_type": "document",
+      "source_file": "sources/Chase Chappell - Inside Ryse.md",
+      "source_location": null,
+      "_origin": "extracted",
+      "id": "note_chase_chappell_inside_ryse",
+      "community": 5,
+      "norm_label": "chase chappell - inside ryse"
     }
   ],
   "links": [
@@ -3970,6 +3980,61 @@
       "weight": 1.0,
       "_origin": "extracted",
       "source": "note_chase_chappell_inside_neurogum",
+      "target": "note_tiktok_shop_army"
+    },
+    {
+      "relation": "wikilink",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "sources/Chase Chappell - Inside Ryse.md",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "extracted",
+      "source": "note_brand_atlas",
+      "target": "note_chase_chappell_inside_ryse"
+    },
+    {
+      "relation": "wikilink",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "sources/Chase Chappell - Inside Ryse.md",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "extracted",
+      "source": "note_chase_chappell_inside_ryse",
+      "target": "note_offer_economics"
+    },
+    {
+      "relation": "wikilink",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "sources/Chase Chappell - Inside Ryse.md",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "extracted",
+      "source": "note_chase_chappell_inside_ryse",
+      "target": "note_playbook"
+    },
+    {
+      "relation": "wikilink",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "sources/Source index.md",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "extracted",
+      "source": "note_chase_chappell_inside_ryse",
+      "target": "note_source_index"
+    },
+    {
+      "relation": "wikilink",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "concepts/TikTok Shop army.md",
+      "source_location": null,
+      "weight": 1.0,
+      "_origin": "extracted",
+      "source": "note_chase_chappell_inside_ryse",
       "target": "note_tiktok_shop_army"
     }
   ]
