@@ -68,10 +68,11 @@ Shorts = brand-story machine. Three levers repeat: (1) unique Meta ad volume, (2
 
 **TTS specialists (claimed):** Medicube $331M · The Ordinary $37M (47K aff / 87K videos) · Comfrt $75M (4 videos/creator) · Bali Body 100K invites.
 
-## Head-to-heads (volume = verdict)
+## Head-to-heads
 
 | Matchup | Date | Watch | Chase's read |
 |---|---|---|---|
+| Reale Actives vs Good Molecules | 2026-12-21 | [08vPX3pLmPk](https://www.youtube.com/watch?v=08vPX3pLmPk) | Reale: 73 active Facebook ads (claimed), polished premium creative, a handful of influencers, and traffic sent directly to bundle product pages. Chase claims bundles can raise AOV, leave more room for acquisition spend, and encourage repeat purchases or subscriptions as shoppers adopt a multi-product routine; no measured lift was given. Good Molecules: 50 active Facebook ads (claimed), with feature/benefit education and affordable products for specific skin concerns; no financial figures given. Chase sees limited reliance on UGC for both and gives no verdict. |
 | Ritual vs Gray Matter | 2026-11-11 | [Wyh71KNMdnI](https://youtu.be/Wyh71KNMdnI) | Gray Matter: 250 Meta ads vs Ritual's 100 (claimed), broader formats and a denser PDP; Ritual is further ahead on TikTok Shop at a claimed $2.3M GMV from 7,600 affiliates and 18,000 videos vs Gray Matter's $22K GMV from 300 affiliates, but both should turn creator winners into Meta ads |
 | Golden Child vs Maev | 2026-08-17 | [h220KULiZrk](https://youtu.be/h220KULiZrk) | GC 80 ads, full format stack |
 | Mars Men vs Thorne | 2026-08-03 | [A0OkbWLk_S8](https://youtu.be/A0OkbWLk_S8) | MM 1,200 ads + 50% offers |

@@ -1,8 +1,8 @@
 ---
 type: index
-title: "Chase Chappell — Shorts Catalog (279)"
+title: "Chase Chappell — Shorts Catalog (280)"
 created: 2026-08-20
-updated: 2026-12-18
+updated: 2026-12-22
 tags:
   - marketing
   - ecommerce
@@ -16,12 +16,13 @@ related:
 
 # Chase Chappell — Shorts Catalog
 
-**279 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-17). Click **Watch** to open the actual clip.
+**280 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-21). Click **Watch** to open the actual clip.
 
 Brand stories / theses: [[Brand atlas]]. Long-form: [[Source index]].
 
 | Date | Title | Views | Watch |
 |---|---|---:|---|
+| 2026-12-21 | Who’s marketing better? Reale Actives or Good Molecules 🧖‍♀️ Let me know what you think below 👇 (1:09) — Chase contrasts Reale’s polished premium ads and bundle product pages with Good Molecules’ affordable, concern-led skincare and educational ads. He claims 73 vs. 50 active Facebook ads, sees little reliance on UGC in either case, and names no winner. | 384 | [08vPX3pLmPk](https://www.youtube.com/watch?v=08vPX3pLmPk) |
 | 2026-12-17 | Neutrogena just launched a new celebrity campaign with Tate McRae 🤯 (1:12) — Chase reports the partnership and proposes using McRae’s skincare routine to seed creator content, remix campaign footage for Meta ads, run concert sampling and coordinated TikTok Shop launches, and bring the same bundle to retail with QR codes. These are recommendations, not reported results. | 1,228 | [IJrj_1ndjcY](https://www.youtube.com/watch?v=IJrj_1ndjcY) |
 | 2026-12-15 | Touchland’s $880M Exit Strategy 👋🏼 (0:57) — Chase says redesigned packaging and fragrances made sanitizer a beauty accessory; creators placed it alongside prestige makeup and skincare, a positioning he credits with helping Touchland reach Sephora and Ulta. The $10 selling price and $880M exit headline are claimed. | 979 | [m5Gj0ow-goY](https://www.youtube.com/watch?v=m5Gj0ow-goY) |
 | 2026-12-14 | 2027 Marketing Predictions: Small Teams Scale the Fastest 🔥 (1:40) — Chase predicts brands will trade multiple agencies for four in-house roles (paid acquisition across Meta, Google, and TikTok Shop; site conversion and retention; creator and affiliate management; ad creative) plus a fractional CMO. He expects AI-assisted reporting and ad variations to help those teams test and act faster, not that higher spend will decide who scales fastest. | 191 | [pPHB79VUqVE](https://www.youtube.com/watch?v=pPHB79VUqVE) |
