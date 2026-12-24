@@ -1,8 +1,8 @@
 ---
 type: index
-title: "Chase Chappell — Shorts Catalog (281)"
+title: "Chase Chappell — Shorts Catalog (283)"
 created: 2026-08-20
-updated: 2026-12-23
+updated: 2026-12-24
 tags:
   - marketing
   - ecommerce
@@ -16,12 +16,14 @@ related:
 
 # Chase Chappell — Shorts Catalog
 
-**281 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-22). Click **Watch** to open the actual clip.
+**283 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-23). Click **Watch** to open the actual clip.
 
 Brand stories / theses: [[Brand atlas]]. Long-form: [[Source index]].
 
 | Date | Title | Views | Watch |
 |---|---|---:|---|
+| 2026-12-23 | Rhode Just Launched Outerwear 🫢 (1:09) — After skincare, makeup and lip-product phone cases, Rhode offered a limited-edition windbreaker by preorder, according to Chase. He frames the drop as a way to test apparel demand with Rhode’s existing audience before committing to a full line; no preorder results are reported. | 1,269 | [qYjDjY5d0YM](https://www.youtube.com/watch?v=qYjDjY5d0YM) |
+| 2026-12-23 | Butter AI Video’s NEWEST Update ‼️ (0:43) — Chase claims Butter can use a reference video or image ad to generate a branded variant, let users edit headlines, colors and product placement, and publish directly to Meta. His demo claims five ads in 60 seconds; he proposes testing demos, testimonials and comparisons but reports no performance results. | 196 | [KCiN1dDuu9I](https://www.youtube.com/watch?v=KCiN1dDuu9I) |
 | 2026-12-22 | Is Bloom Nutrition the smartest brand in marketing right now? 🤯 (1:06) — Chase traces Bloom’s path from creator-led demand for greens to national retail and energy drinks. He argues that pop-ups and a Coachella 7-Eleven takeover use sampling and photo opportunities to generate organic content and support retail demand; no event lift is reported. | 383 | [c1gNiT9ybc8](https://www.youtube.com/watch?v=c1gNiT9ybc8) |
 | 2026-12-21 | Who’s marketing better? Reale Actives or Good Molecules 🧖‍♀️ Let me know what you think below 👇 (1:09) — Chase contrasts Reale’s polished premium ads and bundle product pages with Good Molecules’ affordable, concern-led skincare and educational ads. He claims 73 vs. 50 active Facebook ads, sees little reliance on UGC in either case, and names no winner. | 384 | [08vPX3pLmPk](https://www.youtube.com/watch?v=08vPX3pLmPk) |
 | 2026-12-17 | Neutrogena just launched a new celebrity campaign with Tate McRae 🤯 (1:12) — Chase reports the partnership and proposes using McRae’s skincare routine to seed creator content, remix campaign footage for Meta ads, run concert sampling and coordinated TikTok Shop launches, and bring the same bundle to retail with QR codes. These are recommendations, not reported results. | 1,228 | [IJrj_1ndjcY](https://www.youtube.com/watch?v=IJrj_1ndjcY) |

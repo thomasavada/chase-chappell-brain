@@ -25,6 +25,7 @@ Shorts = brand-story machine. Three levers repeat: (1) unique Meta ad volume, (2
 | **Vuori** | $1B; 1,700 ads | 10× Rhone (670 vs 60) | [-iZAyD0-v5s](https://youtu.be/-iZAyD0-v5s) |
 | **Alo Yoga** | $1B; 990 ads | Offers/collabs vs Lululemon | [0EMwTkfzUC0](https://youtu.be/0EMwTkfzUC0) |
 | **Liquid Death** | $1B | Villain / attention | [XMqf2sk74ag](https://youtu.be/XMqf2sk74ag) |
+| **Rhode** | $1B brand scale (claimed by Chase; metric unspecified); no apparel price or sales reported | Chase reads the move from skincare to makeup, lip-product phone cases and outerwear as lifestyle positioning. A limited-edition, preorder-only windbreaker tests whether the existing audience will buy apparel before Rhode commits to a broader line; no test results reported. | [qYjDjY5d0YM](https://www.youtube.com/watch?v=qYjDjY5d0YM) |
 | **Figs** | $1B | Scrub-wear strategy | [m7ufbDijpAw](https://youtu.be/m7ufbDijpAw) |
 | **Cymbiotika** | 790 ads | Every format | [a5H5iR-d2hw](https://youtu.be/a5H5iR-d2hw) |
 | **Carpe** | $1B trajectory | Problem-solution in first seconds | [Wq7uFzWPJAs](https://youtu.be/Wq7uFzWPJAs) |
