@@ -1,8 +1,8 @@
 ---
 type: index
-title: "Chase Chappell — Shorts Catalog (283)"
+title: "Chase Chappell — Shorts Catalog (284)"
 created: 2026-08-20
-updated: 2026-12-24
+updated: 2026-12-30
 tags:
   - marketing
   - ecommerce
@@ -16,12 +16,13 @@ related:
 
 # Chase Chappell — Shorts Catalog
 
-**283 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-23). Click **Watch** to open the actual clip.
+**284 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-29). Click **Watch** to open the actual clip.
 
 Brand stories / theses: [[Brand atlas]]. Long-form: [[Source index]].
 
 | Date | Title | Views | Watch |
 |---|---|---:|---|
+| 2026-12-29 | 2027 Marketing Predictions: Alix Earle’s Reale Actives is the next big beauty brand… could they be (0:54) — Chase claims $1M in sales in under five minutes, $5M on launch day, a 57,000+ waitlist, and 80% of sales from full-routine kits. He credits years of founder content with building prelaunch demand and sees the kits as a way to encourage reorders. Customer-led creator content, Meta amplification, and major retail are proposed next steps, not reported outcomes. | 1,084 | [Xvu4HbmSivI](https://www.youtube.com/watch?v=Xvu4HbmSivI) |
 | 2026-12-23 | Rhode Just Launched Outerwear 🫢 (1:09) — After skincare, makeup and lip-product phone cases, Rhode offered a limited-edition windbreaker by preorder, according to Chase. He frames the drop as a way to test apparel demand with Rhode’s existing audience before committing to a full line; no preorder results are reported. | 1,269 | [qYjDjY5d0YM](https://www.youtube.com/watch?v=qYjDjY5d0YM) |
 | 2026-12-23 | Butter AI Video’s NEWEST Update ‼️ (0:43) — Chase claims Butter can use a reference video or image ad to generate a branded variant, let users edit headlines, colors and product placement, and publish directly to Meta. His demo claims five ads in 60 seconds; he proposes testing demos, testimonials and comparisons but reports no performance results. | 196 | [KCiN1dDuu9I](https://www.youtube.com/watch?v=KCiN1dDuu9I) |
 | 2026-12-22 | Is Bloom Nutrition the smartest brand in marketing right now? 🤯 (1:06) — Chase traces Bloom’s path from creator-led demand for greens to national retail and energy drinks. He argues that pop-ups and a Coachella 7-Eleven takeover use sampling and photo opportunities to generate organic content and support retail demand; no event lift is reported. | 383 | [c1gNiT9ybc8](https://www.youtube.com/watch?v=c1gNiT9ybc8) |
