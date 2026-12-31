@@ -41,4 +41,6 @@ Platform ROAS is a platform’s attribution claim, not the whole customer journe
 
 When ROAS spikes but Shopify revenue or new-customer volume does not, inspect **Breakdown → Audience segments** before scaling. Define engaged audiences (site/email/social), define existing customers with purchaser history plus the customer list, and separate new audience. For cold acquisition, Chase's current sequence is: exclude purchaser/customer/email lists; test the **acquire new customers** lifecycle objective; compare click-only reporting against view/engagement credit; then test Meta's **incremental attribution** model. Reported ROAS should fall if duplicate credit is removed—that is measurement correction, not necessarily performance decay. Settings and availability can drift; verify them in the live account. Figures in the worked example are **claimed**. [Watch](https://youtu.be/uhH0OZwXrUs)
 
+For **retargeting**, Chase’s Dec. 30 Short adds a specific test: compare **1-day click only** with **7-day click / 1-day view** when Meta may be taking credit for email or SMS sales. This is a test, not a new default. Judge the result by business sales and first-time customer volume alongside platform ROAS. [Watch](https://www.youtube.com/watch?v=aLYW1zq0Dwo&t=22s)
+
 See `/teach-chase`.
