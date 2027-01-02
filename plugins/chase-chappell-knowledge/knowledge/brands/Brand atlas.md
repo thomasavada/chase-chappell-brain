@@ -1,7 +1,7 @@
 ---
 title: Brand atlas
 source: "Chase Chappell YouTube Shorts"
-verified: 2026-12-05
+verified: 2027-01-02
 drift-risk: medium
 source_url: "https://www.youtube.com/@ChaseChappell/shorts"
 ---
@@ -57,7 +57,8 @@ Shorts = brand-story machine. Three levers repeat: (1) unique Meta ad volume, (2
 | **Ridge** | No economics stated | Turn a wallet visit into a kit: key case, power bank and accessories unlock progressive bundle discounts and aim to convert a one-product buyer into a three-product order | [dASspBVqPeM](https://youtu.be/dASspBVqPeM) |
 | **Lovevery** | Free gift valued up to $59 (claimed) | Reward a qualifying subscription with a high-perceived-value gift instead of discounting the core product | [dASspBVqPeM](https://youtu.be/dASspBVqPeM) |
 | **Dermalogica** | No economics stated | Stack free-gift triggers across spend thresholds, email signup and subscription orders to encourage larger carts and longer customer value | [dASspBVqPeM](https://youtu.be/dASspBVqPeM) |
-| **Orion Sleep** | $100M title; 270+ Meta ads (claimed) | Sell better sleep, recovery and daily performance rather than a cooling cover; pair format diversity with an Eight Sleep comparison page, then continue the same education and objection handling through a personalized landing page, financing, 30-night trial and warranty | [FVaQXhs25o8](https://youtu.be/FVaQXhs25o8) |
+| **Orion Sleep** | Chase claims $50M in 10 months, forecasts more than $100M in 2027, and cites 690 active Facebook ads and a $550 offer in the Jan. 1 Short (270+ ads in the earlier snapshot). Gestetner separately claims profitability and revenue approaching $100M; the episode does not reconcile the figures. | Sell better sleep and recovery rather than a cooling cover. Stage creator seeding with an overnight sleep test before sending full systems to winners. Continue education on the product page with demos for hot and cold sleepers and couples, a rival comparison, financing, trial and warranty. [[Chase Chappell - Inside Orion Sleep]] | [Earlier teardown](https://youtu.be/FVaQXhs25o8) · [Jan. 1 Short](https://www.youtube.com/watch?v=Y27UO4wkJlA) · [Long-form](https://www.youtube.com/watch?v=ytNahZIvJEU) |
+| **Eight Sleep** | Chase claims 200+ active Facebook ads and cites a $200-off ad in the Jan. 1 Short; no sales or conversion figures reported. | Position as the pioneer through research, patented technology, AI and pro athletes. Use temperature comparisons, problem–solution ads and creator testimonials; send traffic to a custom product page with a seasonal offer, email capture, a Pod explainer and reviews. | [Y27UO4wkJlA](https://www.youtube.com/watch?v=Y27UO4wkJlA) |
 | **H&M** | No economics stated; claimed use of AI digital twins of real models | Reuse existing talent across new campaign environments instead of reshooting every concept; preserve the real model and brand identity while varying the scene | [bWSwf_WRp3Q](https://youtu.be/bWSwf_WRp3Q) |
 | **L’Oréal** | Claimed thousands of brand images and videos from its own AI content platform | Generate product visuals, animate static assets and adapt content across channels while keeping the product and brand system consistent | [bWSwf_WRp3Q](https://youtu.be/bWSwf_WRp3Q) |
 | **Pepsi** | No economics stated | At F1 Las Vegas, pair exclusive drinks with local-restaurant collaborations and live DJs; Chase's broader mechanism is to borrow attention from a cultural event, then extend the pop-up through attendee content across organic, creator and paid channels | [RvQ1-liEIjk](https://youtu.be/RvQ1-liEIjk) |
@@ -74,6 +75,7 @@ Shorts = brand-story machine. Three levers repeat: (1) unique Meta ad volume, (2
 
 | Matchup | Date | Watch | Chase's read |
 |---|---|---|---|
+| Eight Sleep vs Orion Sleep | 2027-01-01 | [Y27UO4wkJlA](https://www.youtube.com/watch?v=Y27UO4wkJlA) | Chase praises Orion’s greater ad volume and variety, stronger advertised discount, and objection handling. Eight Sleep leans on pioneer credibility; Orion’s founder challenges its pricing and subscription requirement on X and proposes a charity sleep-off. No comparative sales or conversion results are reported. |
 | Reale Actives vs Good Molecules | 2026-12-21 | [08vPX3pLmPk](https://www.youtube.com/watch?v=08vPX3pLmPk) | Reale: 73 active Facebook ads (claimed), polished premium creative, a handful of influencers, and traffic sent directly to bundle product pages. Chase claims bundles can raise AOV, leave more room for acquisition spend, and encourage repeat purchases or subscriptions as shoppers adopt a multi-product routine; no measured lift was given. Good Molecules: 50 active Facebook ads (claimed), with feature/benefit education and affordable products for specific skin concerns; no financial figures given. Chase sees limited reliance on UGC for both and gives no verdict. |
 | Ritual vs Gray Matter | 2026-11-11 | [Wyh71KNMdnI](https://youtu.be/Wyh71KNMdnI) | Gray Matter: 250 Meta ads vs Ritual's 100 (claimed), broader formats and a denser PDP; Ritual is further ahead on TikTok Shop at a claimed $2.3M GMV from 7,600 affiliates and 18,000 videos vs Gray Matter's $22K GMV from 300 affiliates, but both should turn creator winners into Meta ads |
 | Golden Child vs Maev | 2026-08-17 | [h220KULiZrk](https://youtu.be/h220KULiZrk) | GC 80 ads, full format stack |

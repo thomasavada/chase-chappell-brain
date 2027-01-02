@@ -1,13 +1,13 @@
 {
   "brands/Brand atlas.md": {
-    "mtime": 1797555638.416183,
-    "ast_hash": "267a4acbb946f0d401b77d687205c86f",
-    "semantic_hash": "267a4acbb946f0d401b77d687205c86f"
+    "mtime": 1798851764.903687,
+    "ast_hash": "ef76c4511a3fdbb9406148b1bb035c53",
+    "semantic_hash": "ef76c4511a3fdbb9406148b1bb035c53"
   },
   "brands/Shorts catalog.md": {
-    "mtime": 1797555638.6889453,
-    "ast_hash": "ad22b1f56e156b51736cb89fca01e467",
-    "semantic_hash": "ad22b1f56e156b51736cb89fca01e467"
+    "mtime": 1798851764.7214212,
+    "ast_hash": "329b96d6c430ae7168ec3ed3df08267d",
+    "semantic_hash": "329b96d6c430ae7168ec3ed3df08267d"
   },
   "concepts/33 percent rule.md": {
     "mtime": 1795050060.5350506,
@@ -35,9 +35,9 @@
     "semantic_hash": "937c4ae08e50e3f2402a78366969d0a0"
   },
   "concepts/Brand breakdown.md": {
-    "mtime": 1787242774.411794,
-    "ast_hash": "9935142369c5779b17074b991cf5f9db",
-    "semantic_hash": "9935142369c5779b17074b991cf5f9db"
+    "mtime": 1798851765.0676582,
+    "ast_hash": "6ef1107fc5e5708e359d45e03f4f444b",
+    "semantic_hash": "6ef1107fc5e5708e359d45e03f4f444b"
   },
   "concepts/Break-even ROAS and AOV floor.md": {
     "mtime": 1787239295.7535963,
@@ -75,9 +75,9 @@
     "semantic_hash": "b16f2f478d107271697486be576c7f79"
   },
   "concepts/Metric diagnosis tree.md": {
-    "mtime": 1793235830.1335762,
-    "ast_hash": "14a0307d009c9be856610a151cf00105",
-    "semantic_hash": "14a0307d009c9be856610a151cf00105"
+    "mtime": 1798678930.819914,
+    "ast_hash": "d2de9ccf62da297e68b542c9def5acd3",
+    "semantic_hash": "d2de9ccf62da297e68b542c9def5acd3"
   },
   "concepts/Offer economics.md": {
     "mtime": 1794877273.6872852,
@@ -279,10 +279,15 @@
     "ast_hash": "f7c86dee255bf41c195fd709dee6a290",
     "semantic_hash": "f7c86dee255bf41c195fd709dee6a290"
   },
+  "sources/Chase Chappell - Inside Orion Sleep.md": {
+    "mtime": 1798851763.6043618,
+    "ast_hash": "a097fb3ef545d5b75a0e74b469b6cad9",
+    "semantic_hash": "a097fb3ef545d5b75a0e74b469b6cad9"
+  },
   "sources/Chase Chappell - Inside Ryse.md": {
-    "mtime": 1797642104.7700677,
-    "ast_hash": "684e57a1975d78c61569df8b9e3f249b",
-    "semantic_hash": "684e57a1975d78c61569df8b9e3f249b"
+    "mtime": 1797642138.1761067,
+    "ast_hash": "d970f1e1547b84a7710a43cb9061b660",
+    "semantic_hash": "d970f1e1547b84a7710a43cb9061b660"
   },
   "sources/Chase Chappell - Meta Ad Creatives That Stop The Scroll.md": {
     "mtime": 1787239363.4549162,
@@ -350,8 +355,8 @@
     "semantic_hash": "f6f8296dfab62772e42fe764da632a1f"
   },
   "sources/Source index.md": {
-    "mtime": 1797642091.919037,
-    "ast_hash": "f43035b3bac4e5c1f164c9be7ba885bb",
-    "semantic_hash": "f43035b3bac4e5c1f164c9be7ba885bb"
+    "mtime": 1798851764.6014698,
+    "ast_hash": "8875d066442c96d17112f75ed5adc88b",
+    "semantic_hash": "8875d066442c96d17112f75ed5adc88b"
   }
 }

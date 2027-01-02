@@ -1,7 +1,7 @@
 ---
 title: Brand breakdown
 source: "Chase Chappell YouTube Shorts + Hims + Villain"
-verified: 2026-08-20
+verified: 2027-01-02
 drift-risk: low
 related:
   - "[[Brand atlas]]"
@@ -22,6 +22,8 @@ Watch a model short: [Hims](https://youtu.be/b6CBT5y5IJ0) · long-form [Hims $8B
 1. **Unique Meta ad volume** — count + format diversity, not “nice creative.” Head-to-head winner = more unique ads ([[33 percent rule]]).
 2. **Creator army** — TTS affiliates or Meta Hub/Euka, not one celebrity. Alix Earle + 27 ads still loses ([[Brand atlas]] Reale vs Prequel).
 3. **TikTok Shop as distribution** — shoppable volume, not a sales channel.
+
+**When the hero SKU is expensive to seed, check what earns a creator that sample.** In [[Chase Chappell - Inside Orion Sleep]], Orion starts creators with an overnight sleep test, shares winning examples, and sends the full system only to standout creators. Gestetner cites a claimed system value above $2,000; no acquisition-cost outcome is reported. This is a way to screen for creator fit before committing hardware, not a TikTok Shop benchmark. [Watch 3:27](https://www.youtube.com/watch?v=ytNahZIvJEU&t=207s)
 
 ## The hook line
 

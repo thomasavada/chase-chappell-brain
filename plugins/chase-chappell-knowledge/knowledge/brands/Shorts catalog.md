@@ -1,8 +1,8 @@
 ---
 type: index
-title: "Chase Chappell — Shorts Catalog (286)"
+title: "Chase Chappell — Shorts Catalog (287)"
 created: 2026-08-20
-updated: 2026-12-31
+updated: 2027-01-02
 tags:
   - marketing
   - ecommerce
@@ -16,12 +16,13 @@ related:
 
 # Chase Chappell — Shorts Catalog
 
-**286 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2026-12-30). Click **Watch** to open the actual clip.
+**287 YouTube Shorts** ([channel](https://www.youtube.com/@ChaseChappell/shorts), 2025-08-21 → 2027-01-01). Click **Watch** to open the actual clip.
 
 Brand stories / theses: [[Brand atlas]]. Long-form: [[Source index]].
 
 | Date | Title | Views | Watch |
 |---|---|---:|---|
+| 2027-01-01 | Who’s marketing better? Eight Sleep or Orion 😴 (2:00) — Chase claims 200+ active Facebook ads for Eight Sleep vs. 690 for Orion. Eight Sleep leans on research and athlete credibility; Orion pairs varied demos and creator ads with a claimed $550 discount, a product walkthrough and rival comparison. Chase contrasts their founder-led rivalry on X with their funnel choices; he gives no measured winner. | 440 | [Y27UO4wkJlA](https://www.youtube.com/watch?v=Y27UO4wkJlA) |
 | 2026-12-30 | insane brand makes $5.1M/month 🫪 (0:40) — No brand is named in the captions or description. Chase claims monthly revenue rose from $422K to $5.4M in 60 days (the title claims $5.1M/month). He credits recruiting creators at scale, briefing them with winning examples, and running their variants as Meta partnership ads, using striking opening visuals before the product pitch. | 273 | [RF_YKgAHIOs](https://www.youtube.com/watch?v=RF_YKgAHIOs) |
 | 2026-12-30 | How to Fix Meta’s False Attribution 😬 (1:15) — Chase recommends excluding past purchasers from prospecting, testing 1-day click-only attribution for retargeting in place of 7-day click / 1-day view to reduce credit overlap with email and SMS, and testing Meta’s incremental attribution against standard attribution. He recommends judging success by sales growth, not platform ROAS alone; no test results are reported. | 296 | [aLYW1zq0Dwo](https://www.youtube.com/watch?v=aLYW1zq0Dwo) |
 | 2026-12-29 | 2027 Marketing Predictions: Alix Earle’s Reale Actives is the next big beauty brand… could they be (0:54) — Chase claims $1M in sales in under five minutes, $5M on launch day, a 57,000+ waitlist, and 80% of sales from full-routine kits. He credits years of founder content with building prelaunch demand and sees the kits as a way to encourage reorders. Customer-led creator content, Meta amplification, and major retail are proposed next steps, not reported outcomes. | 1,084 | [Xvu4HbmSivI](https://www.youtube.com/watch?v=Xvu4HbmSivI) |

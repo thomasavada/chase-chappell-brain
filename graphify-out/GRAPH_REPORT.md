@@ -1,17 +1,17 @@
-# Graph Report - /Users/thomas/Projects/chase-chappell-brain/plugins/chase-chappell-knowledge/knowledge  (2026-12-19)
+# Graph Report - /Users/thomas/Projects/chase-chappell-brain/plugins/chase-chappell-knowledge/knowledge  (2027-01-02)
 
 ## Corpus Check
-- 71 files · ~22,019 words
+- 72 files · ~23,631 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 71 nodes · 302 edges · 7 communities
+- 72 nodes · 307 edges · 7 communities
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## God Nodes (most connected - your core abstractions)
-1. `playbook` - 64 edges
-2. `Source index` - 50 edges
+1. `playbook` - 65 edges
+2. `Source index` - 51 edges
 3. `33 percent rule` - 26 edges
 4. `index` - 24 edges
 5. `Metric diagnosis tree` - 18 edges
@@ -27,7 +27,7 @@
 Nodes (15): 33 percent rule, 4-campaign method, Andromeda stack, Awareness ladder, CAPI matchback, Chase Chappell - 1460 Meta Ad Creatives Study, Chase Chappell - Ad Formats to 10X Your Brand, Chase Chappell - Andromeda 2.0 (+7 more)
 
 ### Community 1 - "Positioning + offer"
-Nodes (13): Brand atlas, Brand breakdown, Chase Chappell - 100M Offer on Shopify, Chase Chappell - 5 Levels of Brands, Chase Chappell - 5 Levels of Personal Brand, Chase Chappell - Grow Any Brand 20x Faster, Chase Chappell - Hims Hers 8 Billion Brand, Chase Chappell - Inside Neurogum (+5 more)
+Nodes (14): Brand atlas, Brand breakdown, Chase Chappell - 100M Offer on Shopify, Chase Chappell - 5 Levels of Brands, Chase Chappell - 5 Levels of Personal Brand, Chase Chappell - Grow Any Brand 20x Faster, Chase Chappell - Hims Hers 8 Billion Brand, Chase Chappell - Inside Neurogum (+6 more)
 
 ### Community 2 - "Diagnosis + site LTV"
 Nodes (17): Break-even ROAS and AOV floor, Chase Chappell - 1B Funnel Strategy 2026, Chase Chappell - Ecommerce Offer Economics, Chase Chappell - If You Watch One Facebook Ad Video, Chase Chappell - Rise of Bloom Nutrition, Chase Chappell - Rise of Touchland, Chase Chappell - Shopify Conversion Rates 2026, Chase Chappell - Ultimate 2026 Black Friday Cyber Monday Guide (+9 more)
